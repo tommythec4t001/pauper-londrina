@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pauper Londrina</title>
+  <meta name="description" content="Troca e venda de cartas de Pauper entre jogadores de Londrina.">
+  <meta name="theme-color" content="#7d2c1c">
+  <link rel="icon" href="icone.svg" type="image/svg+xml">
+  <link rel="preload" href="fontes/barlow-semi-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header>
+    <div class="faixa">
+      <p class="marca">Pauper Londrina</p>
+      <h1>Qual carta você procura?</h1>
+      <form role="search">
+        <label for="busca">Nome em português ou inglês</label>
+        <input id="busca" type="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search">
+      </form>
+    </div>
+  </header>
+
+  <main class="faixa">
+    <p id="aviso" role="status">Carregando a lista de cartas…</p>
+    <button id="tentar-de-novo" type="button" hidden>Tentar de novo</button>
+    <div id="exemplos">
+      <button type="button">Raio</button>
+      <button type="button">Contramágica</button>
+      <button type="button">Lórien Revealed</button>
+    </div>
+    <ul id="resultados"></ul>
+    <noscript>Este site precisa de JavaScript para buscar as cartas.</noscript>
+  </main>
+
+  <footer class="faixa">
+    <p><strong>Protótipo em teste.</strong> Por enquanto só a busca funciona. Depois vêm as listas do que você tem e procura.</p>
+    <p>Dados das cartas: <a href="https://scryfall.com">Scryfall</a>, atualizados em <span id="data">…</span>. Site de fãs, sem ligação com a Wizards of the Coast.</p>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

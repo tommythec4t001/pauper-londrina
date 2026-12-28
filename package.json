@@ -1,0 +1,10 @@
+{
+  "name": "pauper-londrina",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "site": "python3 -m http.server 8080",
+    "teste": "node --test testes/*.test.mjs",
+    "cartas": "node scripts/atualizar-cartas.mjs"
+  }
+}

@@ -1,0 +1,18 @@
+# Pauper Londrina
+
+Protótipo de troca e venda de cartas de Pauper entre jogadores de Londrina. O plano está em [docs/plano.md](docs/plano.md).
+
+## Onde fica cada coisa
+- `index.html`: o que aparece na página
+- `css/estilo.css`: cores, tamanhos e posições
+- `js/busca.js`: a regra da busca, sem nada de tela
+- `js/app.js`: liga a busca à página
+- `dados/cartas.json`: cartas válidas no Pauper, vindas do Scryfall
+- `testes/`: conferem se a busca continua certa
+
+## Comandos
+- `npm run site`: abre o site em http://localhost:8080 (precisa de Python 3)
+- `npm run teste`: roda os testes (precisa de Node 22)
+- `npm run cartas`: baixa a lista de cartas de novo, quando sair coleção ou mudar a lista de banidas
+
+A fonte Barlow Semi Condensed é livre; a licença está em `fontes/LICENCA.txt`.
