@@ -34,12 +34,14 @@ body {
 }
 
 header { background: var(--terra); color: var(--superficie); padding: max(1rem, env(safe-area-inset-top)) 0 1.5rem; }
-.marca { margin: 0; font-weight: 700; }
-h1 { margin: 1.5rem 0 1rem; font-size: clamp(2rem, 9vw, 2.75rem); line-height: 1.05; font-weight: 700; }
+nav { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+nav a { padding: .5rem 0; overflow-wrap: anywhere; }
+.marca { flex: none; font-weight: 700; text-decoration: none; }
+h1 { margin: 1rem 0; overflow-wrap: anywhere; font-size: clamp(2rem, 9vw, 2.75rem); line-height: 1.05; font-weight: 700; }
 label { display: block; margin-bottom: .35rem; }
 
 /* A letra do campo não pode ter menos de 16px, senão o iPhone dá zoom sozinho. */
-#busca {
+#busca, #nome {
   width: 100%;
   height: 3.25rem;
   padding: 0 .9rem;
@@ -65,6 +67,13 @@ button {
   cursor: pointer;
 }
 button:hover { background: var(--superficie); }
+button:disabled { opacity: .6; cursor: default; }
+.principal { background: var(--terra); border-color: var(--terra); color: var(--superficie); font-weight: 700; }
+.principal:hover { background: #64200f; }
+.acoes { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+.miudo { color: var(--texto-fraco); font-size: .95rem; }
+#nome { border: 1px solid var(--texto-fraco); }
+#erro-nome { margin: .5rem 0 0; color: #8a1c0c; font-weight: 700; }
 #exemplos { display: flex; flex-wrap: wrap; gap: .5rem; }
 
 #resultados { list-style: none; margin: 0; padding: 0; }

@@ -7,6 +7,12 @@ Protótipo de troca e venda de cartas de Pauper entre jogadores de Londrina. O p
 - `css/estilo.css`: cores, tamanhos e posições
 - `js/busca.js`: a regra da busca, sem nada de tela
 - `js/app.js`: liga a busca à página
+- `conta.html` e `js/conta.js`: tela de entrar e escolher o nome
+- `js/perfil.js`: regras do nome de usuário
+- `js/sessao.js`: conversa com o Supabase (login e banco)
+- `js/topo.js`: mostra no topo quem entrou
+- `js/externos/`: biblioteca oficial do Supabase, versão 2.121.0
+- `banco/`: os comandos já aplicados no banco, em ordem
 - `dados/cartas.json`: cartas válidas no Pauper, vindas do Scryfall
 - `testes/`: conferem se a busca continua certa
 

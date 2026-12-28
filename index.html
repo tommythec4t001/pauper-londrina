@@ -13,7 +13,7 @@
 <body>
   <header>
     <div class="faixa">
-      <p class="marca">Pauper Londrina</p>
+      <nav><a class="marca" href="./">Pauper Londrina</a> <a id="link-conta" href="conta.html">Entrar</a></nav>
       <h1>Qual carta você procura?</h1>
       <form role="search">
         <label for="busca">Nome em português ou inglês</label>
@@ -35,10 +35,12 @@
   </main>
 
   <footer class="faixa">
-    <p><strong>Protótipo em teste.</strong> Por enquanto só a busca funciona. Depois vêm as listas do que você tem e procura.</p>
+    <p><strong>Protótipo em teste.</strong> Já dá para buscar cartas e criar sua conta. Depois vêm as listas do que você tem e procura.</p>
     <p>Dados das cartas: <a href="https://scryfall.com">Scryfall</a>, atualizados em <span id="data">…</span>. Site de fãs, sem ligação com a Wizards of the Coast.</p>
   </footer>
 
   <script type="module" src="js/app.js"></script>
+  <script src="js/externos/supabase.js" defer></script>
+  <script type="module" src="js/topo.js"></script>
 </body>
 </html>

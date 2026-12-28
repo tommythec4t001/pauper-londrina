@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sua conta | Pauper Londrina</title>
+  <meta name="theme-color" content="#7d2c1c">
+  <link rel="icon" href="icone.svg" type="image/svg+xml">
+  <link rel="preload" href="fontes/barlow-semi-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header>
+    <div class="faixa">
+      <nav><a class="marca" href="./">Pauper Londrina</a> <a href="./">Buscar cartas</a></nav>
+      <h1>Sua conta</h1>
+    </div>
+  </header>
+
+  <main class="faixa">
+    <p id="aviso" role="status">Carregando…</p>
+    <button id="tentar-de-novo" type="button" hidden>Tentar de novo</button>
+
+    <section id="fora" hidden>
+      <p>Você entra com o Google e escolhe um nome de usuário. Os outros jogadores só veem esse nome.</p>
+      <button id="entrar" class="principal" type="button">Entrar com Google</button>
+      <p class="miudo">O Google nos envia seu e-mail, seu nome e sua foto. Eles ficam na área de login e não aparecem para ninguém.</p>
+    </section>
+
+    <form id="form-nome" hidden novalidate>
+      <label for="nome">Nome de usuário</label>
+      <input id="nome" type="text" maxlength="21" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" aria-describedby="ajuda-nome erro-nome">
+      <p id="erro-nome" role="alert"></p>
+      <p id="ajuda-nome" class="miudo">De 3 a 20 letras sem acento, números ou _. Todos os jogadores veem esse nome: não use seu telefone nem seu e-mail.</p>
+      <div class="acoes">
+        <button id="salvar" class="principal" type="submit">Salvar nome</button>
+        <button id="cancelar" type="button">Cancelar</button>
+      </div>
+    </form>
+
+    <section id="dentro" hidden>
+      <p>Você entrou. É assim que os outros jogadores vão ver você. As listas do que você tem e procura chegam na próxima etapa.</p>
+      <div class="acoes">
+        <button id="trocar" type="button">Trocar nome</button>
+        <button id="sair" type="button">Sair deste aparelho</button>
+      </div>
+    </section>
+    <noscript>Este site precisa de JavaScript para entrar na conta.</noscript>
+  </main>
+
+  <footer class="faixa">
+    <p><strong>Protótipo em teste.</strong> Site de fãs, sem ligação com a Wizards of the Coast.</p>
+  </footer>
+
+  <script src="js/externos/supabase.js" defer></script>
+  <script type="module" src="js/conta.js"></script>
+</body>
+</html>
