@@ -12,7 +12,7 @@
 <body>
   <header>
     <div class="faixa">
-      <nav><a class="marca" href="./">Pauper Londrina</a> <a href="./">Buscar cartas</a></nav>
+      <nav><a class="marca" href="./">Pauper Londrina</a> <a href="./">Buscar</a> <a href="listas.html">Minhas listas</a></nav>
       <h1>Sua conta</h1>
     </div>
   </header>
@@ -29,7 +29,7 @@
 
     <form id="form-nome" hidden novalidate>
       <label for="nome">Nome de usuário</label>
-      <input id="nome" type="text" maxlength="21" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" aria-describedby="ajuda-nome erro-nome">
+      <input id="nome" class="campo" type="text" maxlength="21" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" aria-describedby="ajuda-nome erro-nome">
       <p id="erro-nome" role="alert"></p>
       <p id="ajuda-nome" class="miudo">De 3 a 20 letras sem acento, números ou _. Todos os jogadores veem esse nome: não use seu telefone nem seu e-mail.</p>
       <div class="acoes">
@@ -39,7 +39,8 @@
     </form>
 
     <section id="dentro" hidden>
-      <p>Você entrou. É assim que os outros jogadores vão ver você. As listas do que você tem e procura chegam na próxima etapa.</p>
+      <p>Você entrou. É assim que os outros jogadores vão ver você.</p>
+      <p><a class="botao principal" href="listas.html">Montar minhas listas</a></p>
       <div class="acoes">
         <button id="trocar" type="button">Trocar nome</button>
         <button id="sair" type="button">Sair deste aparelho</button>

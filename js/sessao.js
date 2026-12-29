@@ -7,7 +7,7 @@ const CHAVE_PUBLICA = "sb_publishable_AjzCPijTCSQiE5_JaWm1WQ_cEewWuk2";
 // A conexão só é criada no primeiro uso. Assim, se a biblioteca não carregar,
 // o erro cai no "tentar de novo" da tela em vez de travar a página.
 let conexao = null;
-function cliente() {
+export function cliente() {
   conexao ??= window.supabase.createClient(ENDERECO, CHAVE_PUBLICA, {
     auth: { flowType: "pkce", storageKey: "pauper-londrina-login" },
   });

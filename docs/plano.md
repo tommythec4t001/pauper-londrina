@@ -25,8 +25,8 @@ Um recado curto e uma única resposta ("Combinado" ou "Não tenho mais", com rec
 
 ## Etapas
 1. [x] Busca de cartas Pauper
-2. [ ] Login com Google e nome de usuário (código pronto; falta ligar o Google no Supabase e testar)
-3. [ ] Listas "Tenho sobrando" e "Procuro", com opção de colar
+2. [x] Login com Google e nome de usuário
+3. [ ] Listas "Tenho sobrando" e "Procuro", com opção de colar (publicada; falta testar no celular)
 4. [ ] Combinações, testadas com duas contas
 5. [ ] "Tenho interesse", e-mails e login por e-mail
 6. [ ] Privacidade, apagar conta e teste com 5 a 10 jogadores

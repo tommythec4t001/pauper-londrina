@@ -13,11 +13,11 @@
 <body>
   <header>
     <div class="faixa">
-      <nav><a class="marca" href="./">Pauper Londrina</a> <a id="link-conta" href="conta.html">Entrar</a></nav>
+      <nav><a class="marca" href="./">Pauper Londrina</a> <a href="listas.html">Minhas listas</a> <a id="link-conta" href="conta.html">Entrar</a></nav>
       <h1>Qual carta você procura?</h1>
       <form role="search">
         <label for="busca">Nome em português ou inglês</label>
-        <input id="busca" type="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search">
+        <input id="busca" class="campo" type="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search">
       </form>
     </div>
   </header>
@@ -30,12 +30,12 @@
       <button type="button">Contramágica</button>
       <button type="button">Lórien Revealed</button>
     </div>
-    <ul id="resultados"></ul>
+    <ul id="resultados" class="cartas"></ul>
     <noscript>Este site precisa de JavaScript para buscar as cartas.</noscript>
   </main>
 
   <footer class="faixa">
-    <p><strong>Protótipo em teste.</strong> Já dá para buscar cartas e criar sua conta. Depois vêm as listas do que você tem e procura.</p>
+    <p><strong>Protótipo em teste.</strong> Já dá para montar suas listas. Depois o site vai mostrar quem tem o que você procura.</p>
     <p>Dados das cartas: <a href="https://scryfall.com">Scryfall</a>, atualizados em <span id="data">…</span>. Site de fãs, sem ligação com a Wizards of the Coast.</p>
   </footer>
 

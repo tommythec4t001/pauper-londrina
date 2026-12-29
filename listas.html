@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Minhas listas | Pauper Londrina</title>
+  <meta name="theme-color" content="#7d2c1c">
+  <link rel="icon" href="icone.svg" type="image/svg+xml">
+  <link rel="preload" href="fontes/barlow-semi-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header>
+    <div class="faixa">
+      <nav><a class="marca" href="./">Pauper Londrina</a> <a href="./">Buscar</a> <a id="link-conta" href="conta.html">Entrar</a></nav>
+      <h1>Minhas listas</h1>
+      <div id="abas" hidden>
+        <button id="aba-tenho" type="button">Tenho sobrando</button>
+        <button id="aba-procuro" type="button">Procuro</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="faixa">
+    <p id="aviso" role="status">Carregando…</p>
+    <button id="tentar-de-novo" type="button" hidden>Tentar de novo</button>
+
+    <section id="entre" hidden>
+      <p>Entre e escolha um nome de usuário para montar suas listas.</p>
+      <p><a class="botao principal" href="conta.html">Entrar com Google</a></p>
+    </section>
+
+    <div id="conteudo" hidden>
+      <form id="form-adicionar" role="search">
+        <label id="rotulo-adicionar" for="adicionar">Adicionar</label>
+        <input id="adicionar" class="campo" type="search" placeholder="Nome em português ou inglês" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search">
+      </form>
+      <p id="sobre-a-busca" class="miudo" role="status"></p>
+      <ul id="achadas" class="cartas"></ul>
+
+      <details id="colar">
+        <summary>Colar uma lista</summary>
+        <label for="cola">Uma carta por linha, com a quantidade antes</label>
+        <textarea id="cola" class="campo" rows="6" placeholder="4 Lightning Bolt&#10;2 Contramágica" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea>
+        <p id="dica-colecao" class="miudo">Usa o MTG Collection? Lá, toque em "O que falta", copie e cole aqui.</p>
+        <p class="miudo">Se a carta já está na sua lista, vale a quantidade colada.</p>
+        <button id="conferir" type="button">Conferir lista</button>
+        <div id="conferencia" role="status" hidden>
+          <p id="reconhecidas"></p>
+          <p id="titulo-nao-entraram"></p>
+          <ul id="nao-entraram"></ul>
+          <p id="nao-cabe" class="erro" hidden>Cada lista aceita até 1.000 cartas diferentes. Cole uma lista menor.</p>
+          <button id="salvar-cola" class="principal" type="button">Salvar</button>
+        </div>
+      </details>
+
+      <h2 id="titulo-lista">Tenho sobrando</h2>
+      <p id="vazia"></p>
+      <ul id="lista" class="cartas"></ul>
+    </div>
+    <noscript>Este site precisa de JavaScript para mostrar suas listas.</noscript>
+  </main>
+
+  <footer class="faixa">
+    <p><strong>Protótipo em teste.</strong> Por enquanto só você vê suas listas. Na próxima etapa elas vão mostrar quem tem o que você procura.</p>
+    <p>Site de fãs, sem ligação com a Wizards of the Coast.</p>
+  </footer>
+
+  <script src="js/externos/supabase.js" defer></script>
+  <script type="module" src="js/listas.js"></script>
+</body>
+</html>
