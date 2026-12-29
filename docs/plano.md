@@ -21,15 +21,15 @@
 `perfis` (nome de usuário), `cartas` (válidas por formato), `itens` (quem, carta, tenho/procuro, quantidade), `interesses` (quem avisou quem, carta, recado, resposta). O e-mail fica só na área de login.
 
 ## "Tenho interesse"
-Um recado curto e uma única resposta ("Combinado" ou "Não tenho mais", com recado), ambos avisados por e-mail. Não é um chat. Só passa contato quem quiser escrevê-lo.
+Um recado curto, com uma ou mais cartas marcadas, e uma única resposta ("Combinado" ou "Não tenho mais", com recado), ambos avisados por e-mail. Não é um chat. Só passa contato quem quiser escrevê-lo.
 
 ## Etapas
 1. [x] Busca de cartas Pauper
 2. [x] Login com Google e nome de usuário
 3. [x] Listas "Tenho sobrando" e "Procuro", com opção de colar
-4. [ ] Combinações (publicadas; falta testar com duas contas)
-5. [ ] "Tenho interesse", e-mails e login por e-mail
-6. [ ] Privacidade, apagar conta e teste com 5 a 10 jogadores
+4. [x] Combinações, testadas com duas contas
+5. [ ] "Tenho interesse" e avisos por e-mail (publicados; falta ligar o Gmail e testar), depois login por e-mail
+6. [ ] Privacidade, desligar avisos por e-mail, apagar conta e teste com 5 a 10 jogadores
 
 ## Fora da versão 1
 Lojas e cobrança, ponto de retirada, notas de vendedor e modo rigoroso, bot de WhatsApp, compra automática, chat.

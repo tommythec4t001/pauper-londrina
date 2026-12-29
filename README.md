@@ -12,6 +12,10 @@ Protótipo de troca e venda de cartas de Pauper entre jogadores de Londrina. O p
 - `js/colar.js`: entende uma lista colada, como `4 Lightning Bolt`
 - `combinacoes.html` e `js/combinacoes.js`: tela de quem combina com você
 - `js/combinar.js`: junta as combinações por pessoa e decide a ordem
+- `recados.html` e `js/recados.js`: recados recebidos e enviados
+- `js/interesses.js`: envia e lê os recados
+- `js/porta.js`: pede para entrar ou escolher o nome antes de mostrar a página
+- `supabase/functions/interesse/`: função que salva o recado e manda o e-mail. As senhas ficam no painel do Supabase, nunca aqui
 - `js/itens.js`: lê e grava as listas no banco e pede as combinações
 - `js/tela.js`: peças que mais de uma página usa
 - `js/perfil.js`: regras do nome de usuário

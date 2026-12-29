@@ -23,6 +23,18 @@ export function linhaDaCarta(carta, direita) {
   return item;
 }
 
+// Campo de recado curto, igual em quem envia e em quem responde. O limite também está no banco.
+export function campoDeRecado(id, titulo, exemplo) {
+  const rotulo = criar("label", "", titulo);
+  rotulo.htmlFor = id;
+  const campo = criar("textarea", "campo");
+  campo.id = id;
+  campo.rows = 3;
+  campo.maxLength = 300;
+  campo.placeholder = exemplo;
+  return { rotulo, campo };
+}
+
 export async function carregarCartas() {
   const resposta = await fetch("dados/cartas.json");
   if (!resposta.ok) throw new Error(`resposta ${resposta.status}`);

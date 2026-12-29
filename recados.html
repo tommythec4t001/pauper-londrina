@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Recados | Pauper Londrina</title>
+  <meta name="theme-color" content="#7d2c1c">
+  <link rel="icon" href="icone.svg" type="image/svg+xml">
+  <link rel="preload" href="fontes/barlow-semi-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header>
+    <div class="faixa">
+      <nav>
+        <a class="marca" href="./">Pauper Londrina</a>
+        <a id="link-conta" href="conta.html">Entrar</a>
+        <span class="paginas"><a href="./">Buscar</a> <a href="listas.html">Minhas listas</a> <a href="combinacoes.html">Combinações</a> <a href="recados.html" aria-current="page">Recados</a></span>
+      </nav>
+      <h1>Recados</h1>
+    </div>
+  </header>
+
+  <main class="faixa">
+    <p id="aviso" role="status">Carregando…</p>
+    <button id="tentar-de-novo" type="button" hidden>Tentar de novo</button>
+    <section id="convite" hidden>
+      <p></p>
+      <p><a class="botao principal" href="listas.html">Montar minhas listas</a></p>
+    </section>
+    <section id="recebidos" hidden>
+      <h2>Recebidos</h2>
+      <div></div>
+    </section>
+    <section id="enviados" hidden>
+      <h2>Enviados</h2>
+      <div></div>
+    </section>
+    <noscript>Este site precisa de JavaScript para mostrar os recados.</noscript>
+  </main>
+
+  <footer class="faixa">
+    <p><strong>Protótipo em teste.</strong> Cada recado tem uma resposta só; o resto vocês combinam pessoalmente ou por onde preferirem.</p>
+    <p>Seu e-mail nunca aparece. Quem recebe só sabe seu contato se você escrever no recado.</p>
+    <p>Site de fãs, sem ligação com a Wizards of the Coast.</p>
+  </footer>
+
+  <script src="js/externos/supabase.js" defer></script>
+  <script type="module" src="js/recados.js"></script>
+</body>
+</html>
