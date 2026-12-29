@@ -12,7 +12,11 @@
 <body>
   <header>
     <div class="faixa">
-      <nav><a class="marca" href="./">Pauper Londrina</a> <a href="./">Buscar</a> <a id="link-conta" href="conta.html">Entrar</a></nav>
+      <nav>
+        <a class="marca" href="./">Pauper Londrina</a>
+        <a id="link-conta" href="conta.html">Entrar</a>
+        <span class="paginas"><a href="./">Buscar</a> <a href="listas.html" aria-current="page">Minhas listas</a> <a href="combinacoes.html">Combinações</a></span>
+      </nav>
       <h1>Minhas listas</h1>
       <div id="abas" hidden>
         <button id="aba-tenho" type="button">Tenho sobrando</button>
@@ -57,12 +61,13 @@
       <h2 id="titulo-lista">Tenho sobrando</h2>
       <p id="vazia"></p>
       <ul id="lista" class="cartas"></ul>
+      <p><a class="botao principal" href="combinacoes.html">Ver quem combina comigo</a></p>
     </div>
     <noscript>Este site precisa de JavaScript para mostrar suas listas.</noscript>
   </main>
 
   <footer class="faixa">
-    <p><strong>Protótipo em teste.</strong> Por enquanto só você vê suas listas. Na próxima etapa elas vão mostrar quem tem o que você procura.</p>
+    <p><strong>Protótipo em teste.</strong> Quem tem conta só vê as cartas das suas listas que combinam com as dele, junto com seu nome de usuário.</p>
     <p>Site de fãs, sem ligação com a Wizards of the Coast.</p>
   </footer>
 

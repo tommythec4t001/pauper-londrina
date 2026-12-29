@@ -10,7 +10,9 @@ Protótipo de troca e venda de cartas de Pauper entre jogadores de Londrina. O p
 - `conta.html` e `js/conta.js`: tela de entrar e escolher o nome
 - `listas.html` e `js/listas.js`: tela das duas listas
 - `js/colar.js`: entende uma lista colada, como `4 Lightning Bolt`
-- `js/itens.js`: lê e grava as listas no banco
+- `combinacoes.html` e `js/combinacoes.js`: tela de quem combina com você
+- `js/combinar.js`: junta as combinações por pessoa e decide a ordem
+- `js/itens.js`: lê e grava as listas no banco e pede as combinações
 - `js/tela.js`: peças que mais de uma página usa
 - `js/perfil.js`: regras do nome de usuário
 - `js/sessao.js`: conversa com o Supabase (login e banco)
